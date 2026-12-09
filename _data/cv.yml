@@ -3,12 +3,12 @@
 # Appointments live under 'Experience'; a start_date with no end_date shows as 'Present'. Use spaces, not tabs.
 cv:
   name: David G. Ortiz-Suslow, Ph.D.
-  label: Research Associate Professor, Department of Meteorology, Naval Postgraduate School
+  label: Res. Assoc. Prof., Naval Postgraduate School
   email: dortizsu@nps.edu
   phone: +1 (831) 656-3274
   website: https://david-g-ortizsuslow.github.io
   location: Monterey, CA
-  summary: 'Air-sea interaction, the marine atmospheric boundary layer, and marine fog, studied through field campaigns and small-UAS remote sensing. ORCID: [0000-0002-7424-1603](https://orcid.org/0000-0002-7424-1603)'
+  summary: 'My research focuses on the atmosphere and ocean physical processes that impact U.S. Naval operations across multiple domains. Primarily, my work investigates and advances numerical environmental prediction through focused research on the underlying physics driving model systems, contributing to battlespace awareness, remote sensing, autonomous systems, and environmental impacts on contested logistics. I am particularly focused on the physics of coastal regions, atmospheric turbulence, and multi-phase, environmental flows. My work also directly contributes to understand electromagnetic system performance in the atmospheric boundary layer for remote sensing, autonomy, and directed energy weapons systems.'
   address:
     street: 589 Dyer Rd, Root Hall 269
     city: Monterey
@@ -68,7 +68,7 @@ cv:
       studyType: Bachelor of Science
       start_date: '2007'
       end_date: '2011'
-    Awards:
+    Honors and Awards:
     - title: Engineer & Science Exchange Program
       date: '2026'
       awarder: US Navy
@@ -91,39 +91,39 @@ cv:
       date: '2010'
       awarder: California Sea Grant
     Research Activity:
+    # - label: 2026 – present
+    #   details: PI, ESEP to the Republic of Korea (NIPO, DR-161445), $89K
     - label: 2026 – present
-      details: PI, ESEP to the Republic of Korea (NIPO, DR-161445), $89K
+      details: PI, ESEP to Support US Navy Research on Advanced EO/IR Sensors and Systems (NAVO)
     - label: 2026 – present
-      details: PI, ESEP to Support US Navy Research on Advanced EO/IR Sensors and Systems (NAVO, DR-160846), $50K
-    - label: 2026 – present
-      details: PI, The Impacts of Marine Atmospheric Turbulence & Structure on EO/IR Propagation (ONR, DR-161046), $315K
+      details: PI, The Impacts of Marine Atmospheric Turbulence & Structure on EO/IR Propagation (ONR)
     - label: 2025 – present
-      details: PI, Advancing Littoral wave Breaking and EM Research Through drone Observations (CRUSER), $204K
+      details: PI, Advancing Littoral wave Breaking and EM Research Through drone Observations (CRUSER)
     - label: 2025 – 2026
-      details: Exploiting METOC forecasts in planning for contested logistics (Naval Research Program/Chief of Naval Operations, NPS-26-N112-A)
+      details: Exploiting METOC forecasts in planning for contested logistics (NRP)
     - label: 2024 – 2025
-      details: Value of Extended-Range METOC Forecasts in Planning for Contested Logistics (Naval Research Program/Chief of Naval Operations, NPS-25-N143-A)
+      details: Value of Extended-Range METOC Forecasts in Planning for Contested Logistics (NRP)
     - label: 2022 – 2025
-      details: PI, The Impacts of Waves, Breaking, and Marine Aerosol Entrainment on the Marine Atmospheric Surface Layer (ONR N0001423WX00658), $748.6K
+      details: PI, The Impacts of Waves, Breaking, and Marine Aerosol Entrainment on the Marine Atmospheric Surface Layer (ONR)
     - label: 2021 – 2026
-      details: PI, Naval Partners for Enhancing STEM, in partnership with Prof. Gilly & Stanford University (ONR N0001421WX01731), $367.6K
+      details: PI, Naval Partners for Enhancing STEM, in partnership with Prof. Gilly & Stanford University (ONR)
     - label: 2021 – present
-      details: Fog And Turbulence Interactions in the Marine Atmosphere (ONR N00014-21-1-2296)
+      details: Fog And Turbulence Interactions in the Marine Atmosphere (ONR)
     - label: 2020 – 2024
-      details: Co-PI & Field Chief Scientist, Coastal Land-Air-Sea Interaction (ONR N0001421WX01153), $573.2K
+      details: Co-PI & Field Chief Scientist, Coastal Land-Air-Sea Interaction (ONR)
     - label: '2023'
-      details: PI, sUAS Remote Sensing of Breaking Waves using EO/IR Camera Systems (CRUSER Seed Research Program), $96.8K
+      details: PI, sUAS Remote Sensing of Breaking Waves using EO/IR Camera Systems (CRUSER)
     - label: '2022'
-      details: PI, sUAS-based Remote Sensing of Surface Waves and Breaking using an EO/IR Camera System (CRUSER Seed Research Program/ONR), $98.1K
+      details: PI, sUAS-based Remote Sensing of Surface Waves and Breaking using an EO/IR Camera System (CRUSER)
     - label: 2017 – 2022
-      details: Coupled Air Sea Processes and Electromagnetic ducting Research (ONR N0001418WX01087)
+      details: Coupled Air Sea Processes and Electromagnetic ducting Research (ONR)
     - label: Jun. 2016
-      details: Field Chief Scientist, Coastal Land-Air-Sea Interaction Pilot (ONR N00014-17-1-2800)
+      details: Field Chief Scientist, Coastal Land-Air-Sea Interaction Pilot (ONR)
     - label: 2014 – 2016
-      details: Can a Spray Infused Boundary Layer Alter the Air-Sea Momentum Transfer Rates in High Winds? (NSF 0933943)
+      details: Can a Spray Infused Boundary Layer Alter the Air-Sea Momentum Transfer Rates in High Winds? (NSF)
     Professional Service:
-    - label: Referee
-      details: Atmosphere; Boundary-Layer Meteorology; Bulletin of Marine and Atmospheric Science; Environmental Fluid Mechanics; Geophysical Research Letters; Geoscientific Model Development; Journal of Atmospheric and Oceanic Technology; Journal of the Atmospheric Sciences; Journal of Geophysical Research; Journal of Marine Science and Engineering; Journal of Physical Oceanography; National Science Foundation; National Oceanic and Atmospheric Administration; npj Climate & Atmospheric Science; Oceanography; Physics of Fluids; Quarterly Journal of the Royal Meteorological Society
+    - label: Technical Referee (for example):
+      details: Bulletin of Marine and Atmospheric Science; Geophysical Research Letters; Geoscientific Model Development; Journal of Atmospheric and Oceanic Technology; Journal of the Atmospheric Sciences; Journal of Geophysical Research; Journal of Marine Science and Engineering; Journal of Physical Oceanography; National Science Foundation; National Oceanic and Atmospheric Administration; Physics of Fluids; Quarterly Journal of the Royal Meteorological Society
     Leadership & Service:
     - label: 2025 – present
       details: 'Associate Guest Editor, Nexus of Fog and Turbulence in the Marine Boundary Layer: Outcomes of the FATIMA Mega Project'
@@ -142,7 +142,7 @@ cv:
     - label: 2022 – 2023
       details: Member, U.S. CLIVAR Air-Sea Transition Zone Study Group
     - label: 2020 – 2022
-      details: Lead Guest Editor organizing the ONR MURI CASPER Special Collection in AGU journals
+      details: Lead Guest Editor: CASPER MURI Special Collection in AGU journals
     - label: 2018 – 2022
       details: Member, American Meteorological Society Committee on Air-Sea Interaction
     Synergistic Activities:
@@ -161,17 +161,17 @@ cv:
     - label: Feb. 2016
       details: Primary Chair, AGU/ASLO/TOS Ocean Sciences Meeting 2016
     Advising & Mentoring:
-    - bullet: LT Leroy Gray, Ph.D., Meteorology, Primary Adviser *(December 2029, expected)*
+    - bullet: LT Leroy Gray, Ph.D., Meteorology, Primary Adviser *(Dec. '29, expected)*
     - bullet: Brady Liang (research assistant), Saratoga High School
     - bullet: Eric Guzman-Murguia (intern), California State University Monterey Bay
     - bullet: Dr. Sagi Knobler (postdoc, 2024–2026)
-    - bullet: LCDR Dantaun Bernstein, M.S., Meteorology & Oceanography, Primary Adviser *(Spring 2026)*
-    - bullet: LT Nate Glaubitz, M.S. Meteorology & Oceanography, co-Adviser *(Fall 2025)*
-    - bullet: LT Jeré Combs, M.S. Mechanical Engineering (Outstanding Thesis), Primary Adviser *(Spring 2025)*
-    - bullet: LCDR Syed Saad, M.S. Oceanography, co-Adviser *(Fall 2025, expected)*
-    - bullet: ENS Jackson R. Dabek, M.S. Mechanical Engineering, Primary Adviser *(Spring 2023)*
+    - bullet: LCDR Dantaun Bernstein, M.S., Meteorology & Oceanography, Primary Adviser *(Jun. '26)*
+    - bullet: LT Nate Glaubitz, M.S. Meteorology & Oceanography, co-Adviser *(Dec. '25)*
+    - bullet: LT Jeré Combs, M.S. Mechanical Engineering (Outstanding Thesis), Primary Adviser *(Jun. '25)*
+    # - bullet: LCDR Syed Saad, M.S. Oceanography, co-Adviser *(Fall 2025, expected)*
+    - bullet: ENS Jackson R. Dabek, M.S. Mechanical Engineering, Primary Adviser *(Jun. '23)*
     - bullet: Basil Darby (SJSU/Moss Landing), M.S. Physical Oceanography, mentor
-    Technical, Editorial & Other Contributions:
+    Technical & Editorial Contributions, and Patents:
     - bullet: 'Glaubitz, N., **D. G. Ortiz-Suslow**, J. Ruiz-Plancarte, D. Bernstein, & S. Knobler (2026): Spatial-Temporal Photogrammetry System And Method Thereof.'
     - bullet: 'Flagg, D. D., J. Yung, J. Nachamkin, M. Veasey, E. Shiben, K. Potucek, J. D. Doyle, P. A. Reinecke, S. Chen, J. A. Hlywiak, X. Hong, S. Ballard, C. Benbow, M. Curcic, W. Drennan, H. Graber, B. Haus, B. Lund, J. Macmahan, S. Medina, **D. G. Ortiz-Suslow**, J. Ruiz-Plancarte, Q. Wang, & N. Williams (2024): Model Inter-comparison and Verification in the Atmospheric Boundary Layer with the U.S. Navy''s Coupled Ocean/Atmosphere Mesoscale Prediction System and the U.K. Meteorological Office Unified Model.'
     - bullet: 'Clayson, C. A., C. A. DeMott, S. P. de Szoeke, P. Chang, G. R. Foltz, R. Krishnamurthy, T. Lee, A. Molod, **D. G. Ortiz-Suslow**, J. Pullen, D. H. Richter, H. Seo, P. C. Taylor, E. Thompson, B. V. Bôas, C. J. Zappa, & P. Zuidema (2023): A New Paradigm for Observing and Modeling of Air-Sea Interactions to Advance Earth System Prediction. [https://doi.org/10.5065/24j7-w583](https://doi.org/10.5065/24j7-w583)'
@@ -187,10 +187,11 @@ cv:
     - bullet: 'Helmreich, S. (2021): Flipping the Ship: Ocean Waves, Media Orientations, and Objectivity at Sea. *Media+Environment*, 3(2). Featured.'
     - bullet: 'Helmreich, S. (2021): Moderate Breeze: Seeing Sea States. In *The Work of Wind: Sea*, K. Verlag and Blackwood Gallery. Featured.'
     Refereed Publications:
-    - bullet: Complete list below; also searchable and filterable by type on the [Publications](/publications/) page. 668 citations, h-index 17 (Google Scholar, as of this CV). <sup>&#42;</sup>Conference proceedings, technical reports.
-    - bullet: 'Koračin, D., C. E. Dorman, F. Frntić, H. J. S. Fernando, **D. G. Ortiz-Suslow**, R. Belu, K. Veljović, S. Wang, & A. Dowling (2026): Observations of marine boundary layer, clouds, and fog over the NW Atlantic and Canadian Shelf aboard a research vessel. *Under review at MWR*.'
+    - label: Complete list below
+    – details: Also go to [Publications](/publications/) to filter and search. <sup>&#42;</sup>Conference proceedings, technical reports.
     - bullet: '**Ortiz-Suslow, D. G.**, J. Ruiz-Plancarte, & Q. Wang (2026): Observations of Momentum and Heat Fluxes within Marine Fog. *In preparation for JAS*.'
     - bullet: 'Combs, J., S. Knobler, Q. Wang, & **D. G. Ortiz-Suslow** (2026): Observations of Ocean Surface Roughness and Wind Stress from FLIP. *In preparation*.'
+    - bullet: '**44.**Koračin, D., C. E. Dorman, F. Frntić, H. J. S. Fernando, **D. G. Ortiz-Suslow**, R. Belu, K. Veljović, S. Wang, & A. Dowling (2026): Observations of marine boundary layer, clouds, and fog over the NW Atlantic and Canadian Shelf aboard a research vessel. *Under review at MWR*.'
     - bullet: '**43.** Knobler, S., N. Glaubitz, J. Ruiz-Plancarte, & **D. G. Ortiz-Suslow** (2026): A Technique for Frame-by-Frame Motion-Compensated Drone Imaging for Coastal Surface Current Mapping. *Under review at IEEE GRSL*.'
     - bullet: '**42.** Knobler, S., J. Ruiz-Plancarte, R. Yamaguchi, Q. Wang, M. Curcic, W. Drennan, H. Graber, B. Haus, & **D. G. Ortiz-Suslow** (2026): A Study of Wave Breakers in Narrow-Banded Seas. *Journal of Physical Oceanography*, 56(10), 2341–2362.'
     - bullet: '**41.** Regnier, E., K. Jones, A. Zavala, **D. G. Ortiz-Suslow**, E. Craparo, M. Thomas, S. Lachgar, & C. Desroches (2026): Value of Extended-Range METOC Forecasts in Planning for Contested Logistics.'
