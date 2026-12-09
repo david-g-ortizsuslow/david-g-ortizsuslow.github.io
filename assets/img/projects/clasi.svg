@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="A cartoon signpost pointing to land, air and sea beside a traffic cone and a buoy in a hard hat">
+<defs>
+  <pattern id="tape" width="56" height="56" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+    <rect width="56" height="56" fill="#F5C400"/><rect width="28" height="56" fill="#1f1f1f"/>
+  </pattern>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdeaf7"/><stop offset="1" stop-color="#f4fbfd"/></linearGradient>
+</defs>
+<rect width="1200" height="800" fill="url(#sky)"/>
+<circle cx="1000" cy="130" r="58" fill="#ffe27a"/><path d="M0 470 L1200 470 L1200 770 L0 770 Z" fill="#2b8cbe"/><path d="M0 470 C300 455 800 490 1200 465 L1200 500 L0 505 Z" fill="#6dbbdc"/><path d="M0 640 C300 600 700 690 1200 620 L1200 770 L0 770 Z" fill="#f0d9a0"/><g transform="translate(940,470)"><rect x="-8" y="-100" width="16" height="100" fill="#444"/><ellipse cx="0" cy="8" rx="52" ry="22" fill="#d9381e" stroke="#1f1f1f" stroke-width="4"/><path d="M-36 0 A36 46 0 0 1 36 0 Z" fill="#e9573f" stroke="#1f1f1f" stroke-width="4"/></g><g transform="translate(940,380) rotate(8) scale(0.55)">
+  <path d="M-62 0 A62 58 0 0 1 62 0 Z" fill="#F5C400" stroke="#1f1f1f" stroke-width="5"/>
+  <rect x="-10" y="-58" width="20" height="50" fill="#e2b000" stroke="#1f1f1f" stroke-width="3"/>
+  <rect x="-80" y="-2" width="160" height="14" rx="7" fill="#F5C400" stroke="#1f1f1f" stroke-width="5"/></g><rect x="268" y="150" width="20" height="560" fill="#7a5a36" stroke="#1f1f1f" stroke-width="3"/><polygon points="60,206 94,170 270,170 270,242 94,242" fill="#fff6d6" stroke="#1f1f1f" stroke-width="5"/><text x="177.0" y="217" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="32" fill="#1f1f1f">LAND</text><polygon points="286,262 462,262 496,298 462,334 286,334" fill="#fff6d6" stroke="#1f1f1f" stroke-width="5"/><text x="379.0" y="309" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="32" fill="#1f1f1f">AIR</text><polygon points="70,390 104,354 270,354 270,426 104,426" fill="#fff6d6" stroke="#1f1f1f" stroke-width="5"/><text x="182.0" y="401" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="32" fill="#1f1f1f">SEA</text><rect x="520" y="185" width="330" height="110" rx="12" fill="#fff6d6" stroke="#1f1f1f" stroke-width="5"/><text x="685.0" y="232.1" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="28" fill="#1f1f1f">boundary under</text><text x="685.0" y="266.1" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="28" fill="#1f1f1f">negotiation</text><g transform="translate(610,650)"><polygon points="-26,-110 26,-110 60,0 -60,0" fill="#ff7a1a" stroke="#1f1f1f" stroke-width="4"/><rect x="-34" y="-72" width="68" height="18" fill="#fff"/><rect x="-80" y="0" width="160" height="16" rx="4" fill="#d9d9d9" stroke="#1f1f1f" stroke-width="4"/></g>
+<rect y="0" width="1200" height="34" fill="url(#tape)"/>
+<rect y="766" width="1200" height="34" fill="url(#tape)"/>
+<rect x="330" y="708" width="540" height="52" rx="8" fill="#F5C400" stroke="#1f1f1f" stroke-width="4"/>
+<text x="600" y="745" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="4" fill="#1f1f1f">UNDER CONSTRUCTION</text>
+</svg>
