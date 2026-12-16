@@ -7,7 +7,7 @@ nav: true
 nav_order: 6
 ---
 
-I welcome inquiries about research collaborations, sponsored projects, and prospective students. Email is the best way to reach me.
+Email is the best way to reach me.
 
 **Email:** dortizsu [at] nps.edu
 **Alternate:** dortiz.suslow [at] gmail.com
@@ -15,7 +15,7 @@ I welcome inquiries about research collaborations, sponsored projects, and prosp
 **Office**
 Department of Meteorology
 Naval Postgraduate School
-589 Dyer Rd, Root Hall 269
+589 Dyer Rd, Root Hall 254
 Monterey, CA 93943
 
 **Profiles**
