@@ -23,4 +23,4 @@ Monterey, CA 93943
 [ORCID](https://orcid.org/0000-0002-7424-1603) ·
 [ResearchGate](https://www.researchgate.net/profile/Dave-Ortiz-Suslow) ·
 [LinkedIn](https://www.linkedin.com/in/dave-ortiz-suslow-78a26a362/) ·
-[Instagram](https://www.instagram.com/dgortizsuslow/)
+[Instagram](https://www.instagram.com/d.ortizsuslow/)
