@@ -246,6 +246,7 @@ exclude:
   - gems/
   - migrations/
   - vendor
+  - staging
 keep_files:
   - CNAME
   - .nojekyll
@@ -431,8 +432,6 @@ external_links:
   enabled: true
   rel: external nofollow noopener
   target: _blank
-exclude:
-  - staging
 
 # -----------------------------------------------------------------------------
 # Responsive WebP Images
