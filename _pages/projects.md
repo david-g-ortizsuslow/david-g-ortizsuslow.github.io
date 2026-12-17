@@ -3,8 +3,8 @@ layout: page
 title: projects
 permalink: /projects/
 description: Highlights from some recent work.
-nav: false
-nav_order: 2
+nav: true
+nav_order: 3
 display_categories: [work, fun]
 horizontal: false
 ---

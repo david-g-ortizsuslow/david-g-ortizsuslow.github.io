@@ -1,0 +1,54 @@
+# Team page content. Edit, add, or delete entries freely.
+# Fields: name, role, image, topic (thesis/research title), url (optional),
+#         now (optional, "Now: ..." for former members)
+# image: path under assets/img/team/ (square-ish photos look best)
+
+current:
+- name: LT Leroy Gray
+role: Doctoral student, Meteorology
+image: placeholder.svg
+topic: Process Modeling of Air-Sea Coupling in the Arctic
+url:
+former:
+- name: Sagi Knobler
+role: DOE/ORISE Postdoc, 2024-2026
+image: Knobler_portrait.jpg
+topic: Coastal surface wave dynamics \& breaking
+now: Israel Institute of Technology - Technion
+url:
+- name: LCDR Dantaun Bernstein
+role: M.S. Meteorology & Physical Oceanography (Jun. '26)
+image: LT_Bernstein_OP1.jpg
+topic: Quantifying Deep Water Wave Breaking With Optical Remote Sensing of the Ocean Surface
+now: the Fleet
+url:
+- name: Brady Liang
+role: Research Assistant
+image: Brady_Liang.jpg
+topic: Data visualization & curation
+now: UC San Diego
+url:
+- name: Eric Guzman-Murguia
+role: Undergraduate Research Assistant
+image: placeholder.svg
+topic: Drone Lab
+now: CSUMB Department of Mechatronics
+url:
+- name: LT Nathan Glaubitz
+role: M.S. Meteorology & Physical Oceanography (Dec. '25)
+image: Nate_Glaubitz.jpeg
+topic: Drone-based Remote Sensing of Coastal Ocean Surface Currents
+now: Joint Typhoon Warning Center
+url:
+- name: LT Jeré Combs
+role: M.S. Mechanical & Aerospance Engineering (Jun. '25)
+image: Jere_Combs.jpg
+topic: (Outstanding Thesis Award) A Study of Ocean Surface Roughness Using Field Observations 
+now: the Fleet
+url:
+- name: ENS Jackson Dabek
+role: M.S. Mechanical & Aerospance Engineering (Jun. '23)
+image: Jack_Dabek.jpeg
+topic: Aerodynamic Roughness and Drag Measured from Flip
+now: the Fleet
+url:

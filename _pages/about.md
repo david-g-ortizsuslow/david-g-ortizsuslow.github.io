@@ -27,6 +27,8 @@ latest_posts:
   enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+nav: true
+nav_order: 1
 ---
 
 I am an experimental physicist and earth scientist and presently a Research Associate Professor in the Department of Meteorology at the Naval Postgraduate School in Monterey, California. My research seeks to fundamentally understand the physics of atmosphere and ocean coupling, the characteristics of atmospheric turbulence, and other geophysical fluid processes.

@@ -1,0 +1,12 @@
+# Central navigation settings. Edit here, then run:  ruby _tools/apply_nav.rb
+# Key = the page's file name without ".md" (found in _pages/ or the repo root).
+#   show:  true  -> listed in the top bar      false -> hidden (page still works by URL)
+#   order: position in the top bar (lower = further left)
+
+about:        { show: true,  order: 1 }
+publications: { show: true,  order: 4 }
+projects:     { show: true,  order: 3 }
+team:         { show: true,  order: 2 }
+cv:           { show: true,  order: 5 }
+contact:      { show: true,  order: 6 }
+blog:         { show: false, order: 7 }
