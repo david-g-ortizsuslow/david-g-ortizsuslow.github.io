@@ -1,7 +1,7 @@
 ---
 layout: cv
 permalink: /cv/
-title: CV
+title: cv
 nav: true
 nav_order: 5
 cv_pdf: /assets/pdf/Ortiz-Suslow_CV.pdf # the download icon at the top right of the page; external links also work

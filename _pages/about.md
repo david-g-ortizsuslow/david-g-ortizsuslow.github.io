@@ -31,6 +31,11 @@ nav: true
 nav_order: 1
 ---
 
+<style>
+  /* Subtitle under the name */
+  .post-header .desc { font-weight: 600; }
+</style>
+
 I am an experimental physicist and earth scientist and presently a Research Associate Professor in the Department of Meteorology at the Naval Postgraduate School in Monterey, California. My research seeks to fundamentally understand the physics of atmosphere and ocean coupling, the characteristics of atmospheric turbulence, and other geophysical fluid processes.
 
 I am particularly interested in air-sea exchange mechanisms, ocean surface wave and upper ocean dynamics, and boundary layer processes and turbulence. As an experimentalist, I pursue my research in the field, and in the laboratory, using a variety of platforms and observing systems to study earth system processes, evaluate numerical models, and develop new theoretical understanding.

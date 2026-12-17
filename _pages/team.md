@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /team/
-title: Team
-description: Current and former students, postdocs, and collaborators
+title: team
+description: Current and former trainees
 nav: true
 nav_order: 2
 ---

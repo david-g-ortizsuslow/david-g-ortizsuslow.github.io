@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /contact/
-title: Contact
+title: contact
 description: Collaboration, sponsor, and student inquiries
 nav: true
 nav_order: 6
