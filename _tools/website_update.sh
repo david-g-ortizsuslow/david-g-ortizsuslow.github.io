@@ -23,17 +23,12 @@ echo "== 1/4 Applying nav order and visibility (_tools/nav.yml) =="
 ruby _tools/apply_nav.rb
 
 echo
-echo "== 2/4 Checking YAML syntax =="
-for f in _config.yml _data/*.yml; do
-  [ -f "$f" ] || continue
-  if ruby -ryaml -e 'begin; YAML.load_file(ARGV[0]); rescue Psych::SyntaxError => e; warn e.message; exit 1; end' "$f" 2>/tmp/yaml_err.$$; then
-    echo "ok    $f"
-  else
-    echo "FAIL  $f"; cat /tmp/yaml_err.$$; rm -f /tmp/yaml_err.$$
-    echo "Aborting: fix the YAML error above, then re-run."; exit 1
-  fi
-done
-rm -f /tmp/yaml_err.$$
+echo "== 2/4 Checking YAML (syntax + duplicate keys) =="
+FILES=(_config.yml)
+for f in _data/*.yml; do [ -f "$f" ] && FILES+=("$f"); done
+if ! ruby _tools/check_yaml.rb "${FILES[@]}"; then
+  echo "Aborting: fix the YAML problem above, then re-run."; exit 1
+fi
 
 echo
 echo "== 3/4 git add . && git commit =="
