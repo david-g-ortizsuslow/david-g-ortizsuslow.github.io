@@ -2,7 +2,9 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Associate Professor, Department of Meteorology, Naval Postgraduate School
+subtitle: >
+Research Associate Professor<br>
+Department of Meteorology, Naval Postgraduate School
 
 profile:
   align: right
@@ -27,7 +29,7 @@ latest_posts:
   enabled: true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
-nav: true
+nav: false
 nav_order: 1
 ---
 
@@ -38,7 +40,7 @@ nav_order: 1
 
 I am an experimental physicist and earth scientist and presently a Research Associate Professor in the Department of Meteorology at the Naval Postgraduate School in Monterey, California. My research seeks to fundamentally understand the physics of atmosphere and ocean coupling, the characteristics of atmospheric turbulence, and other geophysical fluid processes.
 
-I am particularly interested in air-sea exchange mechanisms, ocean surface wave and upper ocean dynamics, and boundary layer processes and turbulence. As an experimentalist, I pursue my research in the field, and in the laboratory, using a variety of platforms and observing systems to study earth system processes, evaluate numerical models, and develop new theoretical understanding.
+As an experimentalist, I pursue my research in the field, and in the laboratory, using a variety of platforms and observing systems to study earth system processes, evaluate numerical models, and develop new theoretical understanding. My interests are in air-sea exchange mechanisms, ocean surface wave and upper ocean dynamics, and boundary layer processes and turbulence. 
 
 I received my Ph.D. in Applied Marine Physics from the University of Miami's Rosenstiel School in 2017, and a B.S. in Physics from UC San Diego. My work has been supported by the Office of Naval Research, the National Science Foundation, and other U.S. Navy programs.
 

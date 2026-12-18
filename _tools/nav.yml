@@ -3,7 +3,7 @@
 #   show:  true  -> listed in the top bar      false -> hidden (page still works by URL)
 #   order: position in the top bar (lower = further left)
 
-about:        { show: true,  order: 1 }
+about:        { show: false, order: 1 } # theme always lists About; keep false
 publications: { show: true,  order: 4 }
 projects:     { show: true,  order: 3 }
 team:         { show: true,  order: 2 }
