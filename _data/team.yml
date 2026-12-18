@@ -25,13 +25,13 @@ former:
   - name: Brady Liang
     role: Research Assistant
     image: Brady_Liang.jpg
-    topic: Data visualization & curation
+    topic: Developer, geophysical data visualization & curation
     now: UC San Diego
     url:
   - name: Eric Guzman-Murguia
     role: Undergraduate Research Assistant
-    image: placeholder.svg
-    topic: Drone Lab
+    image: Eric_Guzman-Murguia.jpeg
+    topic: Drone lab assistant
     now: CSUMB Department of Mechatronics
     url:
   - name: LT Nathan Glaubitz
