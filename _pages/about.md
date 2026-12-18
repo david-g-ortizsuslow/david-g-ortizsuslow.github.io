@@ -2,9 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: >
-Research Associate Professor<br>
-Department of Meteorology, Naval Postgraduate School
+subtitle: Research Associate Professor<br>Department of Meteorology, Naval Postgraduate School
 
 profile:
   align: right
