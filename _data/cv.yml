@@ -17,14 +17,15 @@ cv:
     countryCode: US
   sections:
     Experience:
-    - company: Korean Ministry of Defense, Agency for Defense Development
-      position: Visiting Research Scientist
-      location: Daejeon, Republic of Korea
-      start_date: 2026-07
     - company: Naval Postgraduate School, Department of Meteorology
       position: Research Associate Professor
       location: Monterey, CA
       start_date: 2025-07
+    - company: Korean Ministry of Defense, Agency for Defense Development
+      position: Visiting Research Scientist
+      location: Daejeon, Republic of Korea
+      start_date: 2026-07
+      end_date: 2026-12
     - company: Naval Postgraduate School, Department of Meteorology
       position: Research Assistant Professor
       location: Monterey, CA
@@ -91,13 +92,13 @@ cv:
       date: '2010'
       awarder: California Sea Grant
     Research Activity:
-    # - label: 2026 – present
-    #   details: PI, ESEP to the Republic of Korea (NIPO, DR-161445), $89K
-    - label: 2026 – present
-      details: PI, ESEP to Support US Navy Research on Advanced EO/IR Sensors and Systems (NAVO)
     - label: 2026 – present
       details: PI, The Impacts of Marine Atmospheric Turbulence & Structure on EO/IR Propagation (ONR)
-    - label: 2025 – present
+    - label: '2026'
+      details: PI, ESEP to the Republic of Korea (NIPO, DR-161445), $89K
+    - label: '2026'
+      details: PI, ESEP to Support US Navy Research on Advanced EO/IR Sensors and Systems (NAVO)
+    - label: '2026'
       details: PI, Advancing Littoral wave Breaking and EM Research Through drone Observations (CRUSER)
     - label: 2025 – 2026
       details: Exploiting METOC forecasts in planning for contested logistics (NRP)
